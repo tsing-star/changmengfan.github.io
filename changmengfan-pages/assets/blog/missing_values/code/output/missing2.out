@@ -1,0 +1,4 @@
+mean(amounts)          -> missing
+mean(skipmissing(amounts)) -> 176.66666666666666
+coalesce(missing, 0.0) -> 0.0
+sum(coalesce.(amounts, 0.0)) -> 530.0

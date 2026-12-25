@@ -1,0 +1,3 @@
+x == 1   -> missing
+x > 0    -> missing
+isequal(x, missing) -> true

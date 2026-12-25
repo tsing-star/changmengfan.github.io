@@ -1,0 +1,3 @@
+Int64 <: Real ? true
+Float64 <: AbstractFloat ? true
+supertype(Int) = Signed
