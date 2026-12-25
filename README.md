@@ -48,4 +48,4 @@ optimize(prerender=false, minify=false)   # 生成 src/__site/
 
 ## 部署
 
-仓库根目录已包含构建好的 `index.html` 等静态文件与 `.nojekyll`，因此 GitHub Pages 选择 **Deploy from a branch → main / (root)** 即可直接生效；`.github/workflows/deploy.yml` 也会在推送后自动构建并同步到 `gh-pages` 分支。
+仓库根目录已包含构建好的 `index.html` 等静态文件与 `.nojekyll`，因此 GitHub Pages 选择 **Deploy from a branch → main / (root)** 即可直接生效。修改 `src/` 后重新执行 `optimize()` 并同步 `__site/` 到根目录即可更新线上站点。
