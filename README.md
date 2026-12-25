@@ -1,6 +1,8 @@
 # changmengfan.github.io
 
-使用 **Julia + Franklin.jl** 构建的个人主页，部署于 GitHub Pages（`https://changmengfan.github.io`）。
+使用 **Julia + Franklin.jl** 构建的个人主页，部署于 GitHub Pages（`https://tsing-star.github.io/changmengfan.github.io/`）。
+
+> 说明：GitHub 用户主页域名需与用户名一致（即 `tsing-star.github.io`）。仓库名 `changmengfan.github.io` 与用户名 `tsing-star` 不同，因此 GitHub 将其作为**项目站点**托管在 `https://tsing-star.github.io/changmengfan.github.io/`；站点配置 `prepath = "changmengfan.github.io"` 以保证所有链接正确。
 
 ## 目录结构
 
