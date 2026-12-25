@@ -1,0 +1,28 @@
+name: Build and deploy Franklin site
+
+on:
+  push:
+    branches: [main]
+    paths: ['src/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.11'
+      - name: Install Franklin
+        run: julia --project=src -e 'using Pkg; Pkg.instantiate()'
+      - name: Build site
+        run: julia --project=src -e 'using Franklin; cd("src"); optimize(prerender=false, minify=false, sig=true, cleanup=true)'
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./src/__site

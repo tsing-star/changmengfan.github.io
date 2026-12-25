@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="常梦凡的个人主页：关于、研究、培训、教学、兴趣与 Julia 笔记。">
+  <meta name="author" content="常梦凡">
+  {{if hasmath}} {{insert head_katex.html }} {{end}}
+  {{if hascode}} {{insert head_highlight.html }} {{end}}
+  <link rel="stylesheet" href="/css/franklin.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  {{isdef title}} <title>{{fill title}}</title> {{end}}
+</head>
+<body>
+{{insert header.html}}
+
+<main class="site-main wrap">
+<!-- Content appended here -->

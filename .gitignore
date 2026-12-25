@@ -1,0 +1,4 @@
+__site/
+.julia/
+*.jl.*.cov
+.DS_Store
